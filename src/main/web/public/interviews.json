@@ -1,4 +1,121 @@
 [ {
+  "id" : "i_T4viLg44rg5kexCRgYfafF",
+  "leetcodeId" : "8623799",
+  "company" : "Tredence",
+  "role" : "Data Engineering Intern",
+  "yoe" : 0,
+  "rounds" : [ {
+    "id" : "r_XZs9KPA16ynRERLBq3PLac",
+    "questions" : [ {
+      "id" : "q_SwbkCyWiFzega9HsGXLF4h",
+      "type" : "DSA",
+      "content" : "Coding involved bit manipulation and lru related problems."
+    } ]
+  } ],
+  "date" : "2026-11-24"
+}, {
+  "id" : "i_Vtakhr11HdSM4g13q376xw",
+  "leetcodeId" : "8623775",
+  "company" : "Gusto",
+  "role" : "Senior Software Engineer",
+  "yoe" : 0,
+  "rounds" : [ {
+    "id" : "r_QGYfSWsowMtpCWaTn5pwPX",
+    "questions" : [ {
+      "id" : "q_9hHFWEBdUMmHVMxswvHokP",
+      "type" : "DSA",
+      "content" : "Given amount of money to distribute between multiple recipients and given a map that maps the recipient name to amount of money owed to that recipient, write a function that divides the money as evenly as possible between the recipients (all money amounts are supposed to be integers). No recipient is paid more than they are owed, the amount is divided as evenly as possible between the recipients."
+    } ]
+  }, {
+    "id" : "r_EV9mhuts5csVt3Ma7WyRDf",
+    "questions" : [ {
+      "id" : "q_Mk8TX12cFwAfSpAPGmd3NH",
+      "type" : "DSA",
+      "content" : "Go through all of the logs and output a list of objects with each object containing: the response URL, the # of times called, the mean response time, the median response time"
+    } ]
+  }, {
+    "id" : "r_KuA5ZyYTsSgFSvqugH3M4F",
+    "questions" : [ {
+      "id" : "q_BP6CyyGYbneiBYFtqJv7YC",
+      "type" : "MACHINE_CODING",
+      "content" : "Develop a method to calculate the federal income tax return for a given user."
+    }, {
+      "id" : "q_L7ARJ1HHV4HtyvL2mH8jNL",
+      "type" : "LLD",
+      "content" : "how would you represent the different filing statuses and different tax years?"
+    } ]
+  }, {
+    "id" : "r_6rJhPdZP9pqyzYssU94xCX",
+    "questions" : [ {
+      "id" : "q_S1TAJDVwFpegGQowzrLnAd",
+      "type" : "SYSTEM_DESIGN",
+      "content" : "Design a scheduling service to help managers schedule the shifts for their workers next week."
+    } ]
+  }, {
+    "id" : "r_AJbiKu5zUVjowpeWw9p9Dg",
+    "questions" : [ {
+      "id" : "q_Sd1VFjHdtoJexo9y6Gry8V",
+      "type" : "BEHAVIOURAL",
+      "content" : "Why Gusto?"
+    }, {
+      "id" : "q_3xn9FWyEYtJpAJFgbhzbH5",
+      "type" : "BEHAVIOURAL",
+      "content" : "How do you work with ambiguous spaces? How do you work with AI? How can you be more efficient and leverage AI tools?"
+    }, {
+      "id" : "q_PmBksdxnT6yKhyMNpoibFK",
+      "type" : "BEHAVIOURAL",
+      "content" : "Give an example where you saw a bug or a problem in a different engineering group and wanted to fix it."
+    }, {
+      "id" : "q_8nNwabWEX8TaZHQ1NMen53",
+      "type" : "BEHAVIOURAL",
+      "content" : "How did you handle disagreement and how did you persuade others?"
+    }, {
+      "id" : "q_QRFcYuBn6RLwmt4VT1JjXh",
+      "type" : "BEHAVIOURAL",
+      "content" : "Describe time where customer gave you feedback."
+    }, {
+      "id" : "q_5Fz4AkQaBiHbsTjYCLq4e2",
+      "type" : "BEHAVIOURAL",
+      "content" : "Explain how you resolved disagreements with stakeholders."
+    }, {
+      "id" : "q_WNsxpmqHkqnKyNQEV9MmD6",
+      "type" : "BEHAVIOURAL",
+      "content" : "How do you make an impact on the engineering organization?"
+    }, {
+      "id" : "q_WdgMhLAW1oxXDwnFknbi1u",
+      "type" : "BEHAVIOURAL",
+      "content" : "Illustrate how you aided a struggling team member's growth."
+    } ]
+  } ],
+  "date" : "2026-11-24"
+}, {
+  "id" : "i_HA1tmwu44T1v8GrCsfAZat",
+  "leetcodeId" : "8623659",
+  "company" : "Xneeti",
+  "role" : "Full Stack Developer",
+  "yoe" : 0,
+  "rounds" : [ {
+    "id" : "r_3Tx7F91pn9GpruXaW3SaAp",
+    "questions" : [ {
+      "id" : "q_FWtteGNKBRZ6aCVFJLDSgi",
+      "type" : "TECHNICAL",
+      "content" : "A video streaming service stores each viewing in Postgres: userId, videoId, watch_starttime, watch_duration. The primary key and index are on (userId, watch_starttime). The table has about 800M rows and takes about 5K writes per second. Two queries matter: 1. The last 10 videos watched by a user. It runs in about 12 ms. 2. The most-watched (trending) videos for a given day. It times out. How would you change the database and its indexes so that: - the second query becomes fast, - the first query stays fast, and - write throughput is not reduced?"
+    }, {
+      "id" : "q_8EjwUBCfBN7X6Ssc7zYrsp",
+      "type" : "SYSTEM_DESIGN",
+      "content" : "A traffic system has two components, SignalAdjuster (SA) and CameraFeed (CF). They communicate over HTTP and share one database. They run into problems that stop signal state from being updated on time. Split this architecture into three well-defined services so they don't block each other and the signals keep working smoothly. Define: - the protocols between the services, and - a pseudo-code callback in CameraFeed. Constraints: 1. About 50K sensor data items per second. 2. Signal state is write-only. 3. Alerts use both async and sync messages. State which service handles each of the three."
+    }, {
+      "id" : "q_BfS6uwdLowNxif4H8VDAUC",
+      "type" : "TECHNICAL",
+      "content" : "A video-metadata ingestion service pulls data from 7 external producers: - 2 are flaky, - 4 are slow (about 8 seconds at P99), - 1 is reliable. Write a YAML configuration for the ingestion worker so that: - it doesn't crash on producer-side failures, - the request timeout is 3 seconds, - retries are limited to 2, with a 500 ms backoff with jitter, - at most 50 connections are open at once, and anything beyond that is sharded away. Also configure a circuit breaker for failures."
+    }, {
+      "id" : "q_CtpGpPbfx1ZFPcZ3gqhYhH",
+      "type" : "SYSTEM_DESIGN",
+      "content" : "A city office provides a REST API that mobile apps, a trip planner and bus display panels use to query bus status. - Existing: v1/buses/{id} returns the ETA in minutes and routeName (the next station). - Needed: ETA in seconds, a routeId (UUID), and occupancy (low, medium, high). - Constraint: the bus display panels can't receive software updates, so the existing behaviour must stay backward compatible. How would you introduce or adjust the API? List the trade-offs of each option and of the choices you make."
+    } ]
+  } ],
+  "date" : "2026-11-24"
+}, {
   "id" : "i_Y8sntSvpcuBKtSs71p7jR7",
   "leetcodeId" : "8619040",
   "company" : "Oracle",
