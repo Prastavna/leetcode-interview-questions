@@ -1,4 +1,23 @@
 [ {
+  "id" : "i_QodYXRQcEcVRdUkeztUeUt",
+  "leetcodeId" : "8627763",
+  "company" : "Bloomberg",
+  "role" : "Senior Software Engineer",
+  "yoe" : 0,
+  "rounds" : [ {
+    "id" : "r_HQSYgGQBvf3GasyU3hgjuk",
+    "questions" : [ {
+      "id" : "q_TzkBb2qZeHhBAaFFs7uvFV",
+      "type" : "SCREENING",
+      "content" : "Given an array arr of n integers, divide it into exactly k consecutive, non-overlapping, non-empty subarrays such that every element belongs to exactly one subarray. The score of a subarray is defined as: maximum element in the subarray × number of elements in the subarray. For example, the score of [1, 4, 2] is 4 × 3 = 12. The beauty of a partition is the maximum score among all k subarrays. Find the minimum possible beauty over all valid partitions."
+    }, {
+      "id" : "q_XTP4k8yrfp2TESe3WeHZJ1",
+      "type" : "SCREENING",
+      "content" : "Given an array arr of n non-negative integers, one operation consists of: Choosing a positive integer x. Subtracting 1 from every element in the array that is greater than or equal to x. You can perform this operation zero or more times. The value of x can be different for different operations. Find the number of distinct final arrays that can be obtained, modulo 10^9 + 7."
+    } ]
+  } ],
+  "date" : "2026-11-28"
+}, {
   "id" : "i_Dg3EzHGkMVDRGzanuozsga",
   "leetcodeId" : "8624374",
   "company" : "Veeam",
