@@ -1,4 +1,51 @@
 [ {
+  "id" : "i_6cUtmfS1K3sMdMVe4cA3At",
+  "leetcodeId" : "8633024",
+  "company" : "ITC Infotech",
+  "role" : "Principal Engineer",
+  "yoe" : 0,
+  "rounds" : [ {
+    "id" : "r_LdQ35pmv6knJitSWhmV5o1",
+    "questions" : [ {
+      "id" : "q_YYUf2fAE2AT5R1bCSmDzhE",
+      "type" : "HLD",
+      "content" : "Explain your current application architecture."
+    }, {
+      "id" : "q_GwnWJhBkVYxtreGu6PTfsu",
+      "type" : "TECHNICAL",
+      "content" : "Explain the internal working of JWT."
+    }, {
+      "id" : "q_66vVNnn1MMMiuPJcCRnNgB",
+      "type" : "TECHNICAL",
+      "content" : "What is the difference between access token and refresh token?"
+    }, {
+      "id" : "q_LZmBfZuRgmCexoQeBtc9Xr",
+      "type" : "TECHNICAL",
+      "content" : "Where are access tokens and refresh tokens persisted?"
+    }, {
+      "id" : "q_7z2gH9kyGTH7zLohnmuPoS",
+      "type" : "TECHNICAL",
+      "content" : "How are JWT tokens validated?"
+    }, {
+      "id" : "q_5b4ouqqHBgiYqGotuYmdKu",
+      "type" : "TECHNICAL",
+      "content" : "Explain the end-to-end authentication flow using Microsoft Entra ID."
+    }, {
+      "id" : "q_6UaP7k9i73qaW2MpDKx6Uc",
+      "type" : "TECHNICAL",
+      "content" : "Write a Dockerfile for a Java Spring Boot application."
+    }, {
+      "id" : "q_He37wMS5SiFSYyXjw7pAUf",
+      "type" : "TECHNICAL",
+      "content" : "Explain the end-to-end deployment flow from Git to AWS EKS."
+    }, {
+      "id" : "q_9oBqbovPcP9yX21vt1XNPg",
+      "type" : "TECHNICAL",
+      "content" : "How does code move from Git through the CI/CD pipeline to production?"
+    } ]
+  } ],
+  "date" : "2026-12-03"
+}, {
   "id" : "i_S5CJMzww5PWJQCvTbu14nX",
   "leetcodeId" : "8629227",
   "company" : "Shnoor International LLC",
