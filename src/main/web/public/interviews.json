@@ -1,4 +1,23 @@
 [ {
+  "id" : "i_NFScCmrAsEdTVF6LBE4XbM",
+  "leetcodeId" : "8636634",
+  "company" : "Revrr AI",
+  "role" : "SDE",
+  "yoe" : 0,
+  "rounds" : [ {
+    "id" : "r_5UaqaNyt9sSQAMj9Ugk3hp",
+    "questions" : [ {
+      "id" : "q_Y3XAJKgqF5GpjkheBHjpYm",
+      "type" : "DSA",
+      "content" : "Apply Operations to an Array"
+    }, {
+      "id" : "q_N1pgeDBuJYhCnAVniuxhtz",
+      "type" : "SYSTEM_DESIGN",
+      "content" : "When a customer places an order, the system needs to suggest the 3 nearest locker locations that have available space for their package size within 5 miles of their delivery address. Design the DB to achieve this feature requirement. Tell the technologies you will use to acheieve the below."
+    } ]
+  } ],
+  "date" : "2026-12-06"
+}, {
   "id" : "i_5faMWbDtSBq4zh7KvYxhpC",
   "leetcodeId" : "8634347",
   "company" : "Locus.sh",
