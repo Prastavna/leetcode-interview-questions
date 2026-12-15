@@ -1,4 +1,39 @@
 [ {
+  "id" : "i_LnSddeVoP4rxipo1v5QZNC",
+  "leetcodeId" : "8638320",
+  "company" : "Osttra",
+  "role" : "",
+  "yoe" : 0,
+  "rounds" : [ {
+    "id" : "r_JFX31J44cRcH61AzrXSunL",
+    "questions" : [ {
+      "id" : "q_Np6Dc45DkrubC8jGEK9NVa",
+      "type" : "SYSTEM_DESIGN",
+      "content" : "How would you prevent unnecessary repeated requests and reduce database load?"
+    }, {
+      "id" : "q_PhFULeZjZ9JyWAdbzbn5hU",
+      "type" : "SYSTEM_DESIGN",
+      "content" : "How would you ensure inventory consistency and prevent overselling during concurrent purchases?"
+    }, {
+      "id" : "q_XdAx8ZpQsLYyaehfeYVZaW",
+      "type" : "SYSTEM_DESIGN",
+      "content" : "How would you minimize downtime and ensure high availability and automatic recovery?"
+    }, {
+      "id" : "q_Rg3m8CiHK3ie4sfacDaam4",
+      "type" : "SYSTEM_DESIGN",
+      "content" : "How would you identify the root cause and optimize database performance?"
+    }, {
+      "id" : "q_YQpoihU5Ls7eaYT9nb1urH",
+      "type" : "SYSTEM_DESIGN",
+      "content" : "How would you optimize search performance and reduce query execution time?"
+    }, {
+      "id" : "q_7ajFBGjDDNhFRyTxzd6csq",
+      "type" : "SYSTEM_DESIGN",
+      "content" : "As a system designer, how would you redesign the database architecture and application to handle these issues, improve performance, prevent overselling, and ensure high availability under concurrent user traffic?"
+    } ]
+  } ],
+  "date" : "2026-12-08"
+}, {
   "id" : "i_NFScCmrAsEdTVF6LBE4XbM",
   "leetcodeId" : "8636634",
   "company" : "Revrr AI",
