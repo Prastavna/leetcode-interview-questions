@@ -1,4 +1,26 @@
 [ {
+  "id" : "i_3rHYAUb43YppS84Mosix1x",
+  "leetcodeId" : "8644713",
+  "company" : "House of EdTech",
+  "role" : "Senior Software Engineer",
+  "yoe" : 0,
+  "rounds" : [ {
+    "id" : "r_51br59ZT7TbemuKBo7bmiJ",
+    "questions" : [ {
+      "id" : "q_7Vn7BbKkfstJKK1a2RHNWJ",
+      "type" : "LLD",
+      "content" : "Designed and implemented the core in-memory/service layer for a Time-Scheduled URL Shortener (e.g., go.co/launch), supporting multiple time-windowed destination URLs per short code plus a mandatory fallback default URL when no window is active."
+    } ]
+  }, {
+    "id" : "r_QWyyq3rcBKZgxkfgJDqK7t",
+    "questions" : [ {
+      "id" : "q_KXbs6vcxu6JeMyyapcnSLs",
+      "type" : "HLD",
+      "content" : "Design Instagram."
+    } ]
+  } ],
+  "date" : "2026-12-12"
+}, {
   "id" : "i_RsMqSShjSFnTzR7pcTX4zZ",
   "leetcodeId" : "8643153",
   "company" : "REA",
