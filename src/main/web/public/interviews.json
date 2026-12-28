@@ -1,4 +1,46 @@
 [ {
+  "id" : "i_Vv7HMiQy8R2QkWa1Th2Sat",
+  "leetcodeId" : "8656099",
+  "company" : "PayPay Corporation",
+  "role" : "Backend Engineer",
+  "yoe" : 0,
+  "rounds" : [ {
+    "id" : "r_QocbHT9DzVPMm95ywq2vNq",
+    "questions" : [ {
+      "id" : "q_6Fd5527hpzzRMwWQLLrinr",
+      "type" : "DSA",
+      "content" : "Given an integer array, count how many integers satisfy both conditions: 1. The integer is divisible by 3. 2. Its decimal representation contains at least two occurrences of digit 7."
+    }, {
+      "id" : "q_5UZMKH1PhXH1TS2981oHXS",
+      "type" : "DSA",
+      "content" : "Simulate a card game involving two players. Both players have a deck of cards. In every round, both players draw the top card. The player with the higher card wins both cards. The winner places their own card at the bottom of their deck first, followed by the opponent's card. Player A wins in case of a tie (A >= B). Continue until one player's deck becomes empty. Return the number of rounds played."
+    }, {
+      "id" : "q_4zt1MHJbWtsphcw7mYsHeh",
+      "type" : "DSA",
+      "content" : "Given a matrix, perform clockwise rotations of matrix regions while keeping the two main diagonals unchanged."
+    }, {
+      "id" : "q_EP3rsLBFeT5rHvcQ3wKsVF",
+      "type" : "DSA",
+      "content" : "A sequence of queries involves: +x: Add an integer value. -x: Remove an integer value. An integer diff used to determine valid triplets. The task involves maintaining the collection dynamically and counting triplets satisfying a particular difference-based condition."
+    } ]
+  } ],
+  "date" : "2026-12-21"
+}, {
+  "id" : "i_81nYjntPjFGFHAdXfurEQ8",
+  "leetcodeId" : "8656007",
+  "company" : "Cornerstone OnDemand",
+  "role" : "Senior AI Engineer",
+  "yoe" : 0,
+  "rounds" : [ {
+    "id" : "r_LXqdUXnxNNgeYmgojWuR1Z",
+    "questions" : [ {
+      "id" : "q_A5aQJm38XaNafmbpq7BcJb",
+      "type" : "DSA",
+      "content" : "Find the longest substring without repeating characters."
+    } ]
+  } ],
+  "date" : "2026-12-21"
+}, {
   "id" : "i_XzgjRYewNtLiTXNck33X7u",
   "leetcodeId" : "8649892",
   "company" : "Zoho",
