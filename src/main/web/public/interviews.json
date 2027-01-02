@@ -1,4 +1,49 @@
 [ {
+  "id" : "i_WeV4VMnaaqnSLoMqJkYCPt",
+  "leetcodeId" : "8662810",
+  "company" : "Wissen Technology",
+  "role" : "Java + AI developer",
+  "yoe" : 3,
+  "rounds" : [ {
+    "id" : "r_C1f5zS3QXp1mrtFA6qgq4y",
+    "questions" : [ {
+      "id" : "q_Q5BLTqkJYN6kD8fCWQDwQK",
+      "type" : "DSA",
+      "content" : "Aggressive cows"
+    }, {
+      "id" : "q_6sQHAvGkEWDqnLozEiHLZW",
+      "type" : "DSA",
+      "content" : "Given a string, find the longest substring with the frequency at most k for a character."
+    } ]
+  }, {
+    "id" : "r_7FMioPBbaxwBkiGcznNCkd",
+    "questions" : [ {
+      "id" : "q_8qwuMiHGt6SvbaibMgdEuF",
+      "type" : "DSA",
+      "content" : "Find the number in the rotated sorted array"
+    }, {
+      "id" : "q_WgG9hrdV2kpiTaQF7j22nL",
+      "type" : "DSA",
+      "content" : "Given string find the longest substring with no duplicate character."
+    } ]
+  } ],
+  "date" : "2026-12-26"
+}, {
+  "id" : "i_KM1AMrzZnQ6H889URzSFiG",
+  "leetcodeId" : "8661769",
+  "company" : "Bloomberg",
+  "role" : "SWE",
+  "yoe" : 0,
+  "rounds" : [ {
+    "id" : "r_Q95BgLUDaEcgBqqjFBydym",
+    "questions" : [ {
+      "id" : "q_XsCifi2LdMsVjxbf5oPD1a",
+      "type" : "DSA",
+      "content" : "heap-based coding question"
+    } ]
+  } ],
+  "date" : "2026-12-26"
+}, {
   "id" : "i_N9uEn557atrovQjR2f78Sx",
   "leetcodeId" : "8659905",
   "company" : "Motive",
